@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airport Transfers Oxfordshire | O2 Taxi – All UK Airports</title>
+  <meta name="description" content="O2 Taxi covers all major UK airports from Oxfordshire. Heathrow, Gatwick, Luton, Stansted, Birmingham and Oxford airport transfers. Fixed prices, 24/7. Call 07923 360048." />
+  <link rel="canonical" href="https://airport.o2taxi.com/airports.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root{--green-deep:#0d3d2b;--green-mid:#155e3e;--green-bright:#1fa65c;--green-light:#27c96f;--green-glow:#3dffa0;--gold:#f0c040;--white:#f8fdf9;--off-white:#eef7f1;--text-dark:#0a1f14;--text-mid:#2e4a39;--text-muted:#5a7a66;--card-bg:#ffffff;--shadow:0 4px 32px rgba(13,61,43,0.13);--shadow-lg:0 16px 64px rgba(13,61,43,0.2);--radius:14px;--radius-lg:24px;}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--text-dark);overflow-x:hidden;}
+    h1,h2,h3,h4{font-family:'Syne',sans-serif;}
+    nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(13,61,43,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(39,201,111,0.15);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:68px;}
+    .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+    .nav-logo-icon{width:42px;height:42px;background:linear-gradient(135deg,var(--green-bright),var(--green-glow));border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:18px;color:var(--green-deep);}
+    .nav-logo-text{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:#fff;}
+    .nav-logo-text span{color:var(--green-glow);}
+    .nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
+    .nav-links a{color:rgba(255,255,255,0.82);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color 0.2s;}
+    .nav-links a:hover,.nav-links a.active{color:var(--green-glow);}
+    .nav-cta{background:linear-gradient(135deg,var(--green-bright),var(--green-light));color:#fff;font-weight:600;font-size:0.88rem;padding:10px 20px;border-radius:50px;text-decoration:none;box-shadow:0 2px 12px rgba(39,201,111,0.35);}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+    .hamburger span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;}
+    .mobile-nav{display:none;position:fixed;inset:0;z-index:999;background:var(--green-deep);flex-direction:column;align-items:center;justify-content:center;gap:32px;}
+    .mobile-nav.open{display:flex;}
+    .mobile-nav a{color:#fff;font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:700;text-decoration:none;}
+    .mobile-nav .close{position:absolute;top:20px;right:24px;background:none;border:none;color:#fff;font-size:2rem;cursor:pointer;}
+    .call-banner{background:linear-gradient(90deg,var(--green-bright),var(--green-light));text-align:center;padding:14px 5%;margin-top:68px;}
+    .call-banner a{color:#fff;font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;text-decoration:none;}
+    .page-hero{padding:70px 5% 60px;background:radial-gradient(ellipse 80% 60% at 60% 30%,rgba(39,201,111,0.08) 0%,transparent 70%),linear-gradient(160deg,var(--green-deep) 0%,#0a2a1c 55%,#071a10 100%);text-align:center;}
+    .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(39,201,111,0.12);border:1px solid rgba(39,201,111,0.3);color:var(--green-glow);font-size:0.78rem;font-weight:600;padding:6px 14px;border-radius:50px;margin-bottom:20px;text-transform:uppercase;letter-spacing:0.05em;}
+    .page-hero h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:800;color:#fff;line-height:1.1;margin-bottom:16px;}
+    .page-hero h1 span{color:var(--green-glow);}
+    .page-hero p{color:rgba(255,255,255,0.7);font-size:1.05rem;max-width:580px;margin:0 auto 28px;line-height:1.7;}
+    .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+    .btn-primary{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--green-bright),var(--green-light));color:#fff;font-weight:700;font-size:1rem;padding:15px 30px;border-radius:50px;text-decoration:none;transition:all 0.25s;box-shadow:0 4px 20px rgba(39,201,111,0.4);font-family:'Syne',sans-serif;}
+    .btn-secondary{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border:1.5px solid rgba(255,255,255,0.25);color:#fff;font-weight:600;font-size:1rem;padding:15px 28px;border-radius:50px;text-decoration:none;}
+    .section{padding:70px 5%;}
+    .section-wrap{max-width:1100px;margin:0 auto;}
+    .section-label{font-size:0.78rem;font-weight:700;color:var(--green-bright);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;}
+    .section-title{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800;color:var(--text-dark);margin-bottom:14px;}
+    .section-title.light{color:#fff;}
+    .section-sub{color:var(--text-muted);font-size:1rem;line-height:1.7;max-width:560px;margin-bottom:44px;}
+    .section-sub.light{color:rgba(255,255,255,0.6);}
+    .airports-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;}
+    .airport-card{background:var(--card-bg);border:1.5px solid #e2f0e8;border-radius:var(--radius-lg);padding:32px;transition:all 0.28s;text-decoration:none;color:inherit;display:block;position:relative;overflow:hidden;}
+    .airport-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--green-bright),var(--green-glow));transform:scaleX(0);transform-origin:left;transition:transform 0.3s;}
+    .airport-card:hover{border-color:var(--green-bright);transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+    .airport-card:hover::before{transform:scaleX(1);}
+    .ac-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:16px;}
+    .ac-icon{font-size:2.5rem;}
+    .ac-code{background:var(--off-white);color:var(--green-mid);font-size:0.78rem;font-weight:700;padding:4px 10px;border-radius:6px;letter-spacing:0.08em;font-family:'Syne',sans-serif;}
+    .ac-name{font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--text-dark);margin-bottom:8px;}
+    .ac-meta{color:var(--text-muted);font-size:0.88rem;line-height:1.6;margin-bottom:16px;}
+    .ac-stats{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:16px;}
+    .ac-stat{background:var(--off-white);border-radius:8px;padding:8px 12px;font-size:0.8rem;color:var(--text-mid);}
+    .ac-stat strong{color:var(--green-mid);display:block;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:2px;}
+    .ac-link{display:inline-flex;align-items:center;gap:6px;color:var(--green-bright);font-weight:600;font-size:0.88rem;font-family:'Syne',sans-serif;}
+    .routes-banner{background:linear-gradient(135deg,var(--green-deep),#071a10);padding:60px 5%;}
+    .routes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;}
+    .route-pill{background:rgba(255,255,255,0.06);border:1px solid rgba(39,201,111,0.2);border-radius:50px;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;font-size:0.9rem;transition:all 0.2s;}
+    .route-pill:hover{background:rgba(255,255,255,0.12);border-color:rgba(39,201,111,0.5);}
+    .route-pill span{color:var(--green-glow);}
+    .includes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:40px;}
+    .include-item{display:flex;align-items:flex-start;gap:14px;}
+    .include-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--green-bright),var(--green-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;}
+    .include-text strong{display:block;font-family:'Syne',sans-serif;font-weight:700;color:var(--text-dark);font-size:0.95rem;margin-bottom:4px;}
+    .include-text p{color:var(--text-muted);font-size:0.85rem;line-height:1.55;}
+    .wa-float{position:fixed;bottom:28px;right:28px;z-index:999;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.5);text-decoration:none;animation:wa-pulse 2.5s infinite;}
+    @keyframes wa-pulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,0.5),0 0 0 0 rgba(37,211,102,0.4);}50%{box-shadow:0 4px 20px rgba(37,211,102,0.5),0 0 0 14px rgba(37,211,102,0);}}
+    .wa-float svg{width:32px;height:32px;}
+    footer{background:var(--green-deep);color:rgba(255,255,255,0.65);padding:50px 5% 26px;}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;max-width:1100px;margin:0 auto;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:24px;}
+    .footer-brand p{font-size:0.88rem;line-height:1.7;margin-top:14px;max-width:280px;}
+    .footer-col h5{font-family:'Syne',sans-serif;font-weight:700;color:#fff;font-size:0.9rem;margin-bottom:14px;}
+    .footer-col ul{list-style:none;}
+    .footer-col ul li{margin-bottom:8px;}
+    .footer-col ul li a{color:rgba(255,255,255,0.6);text-decoration:none;font-size:0.88rem;transition:color 0.2s;}
+    .footer-col ul li a:hover{color:var(--green-glow);}
+    .footer-bottom{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+    .footer-bottom p{font-size:0.82rem;}
+    .footer-bottom a{color:var(--green-glow);text-decoration:none;}
+    @media(max-width:900px){.nav-links,.nav-cta{display:none;}.hamburger{display:flex;}.footer-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:600px){.footer-grid{grid-template-columns:1fr;}.airports-grid{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close" onclick="document.getElementById('mobileNav').classList.remove('open')">✕</button>
+    <a href="index.html">Home</a>
+    <a href="airports.html">Airports</a>
+    <a href="services.html">Services</a>
+    <a href="areas.html">Areas</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="tel:07923360048" style="color:var(--green-glow)">📞 07923 360048</a>
+  </div>
+  <nav>
+    <a href="index.html" class="nav-logo"><div class="nav-logo-icon">O2</div><div class="nav-logo-text">O2 <span>Taxi</span></div></a>
+    <ul class="nav-links">
+      <li><a href="airports.html" class="active">✈ Airports</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="areas.html">Areas</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="tel:07923360048" class="nav-cta">📞 07923 360048</a>
+    <button class="hamburger" onclick="document.getElementById('mobileNav').classList.add('open')"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="call-banner"><a href="tel:07923360048">📞 07923 360048 &nbsp;|&nbsp; Fixed Price Airport Transfers – All UK Airports – 24/7</a></div>
+
+  <section class="page-hero">
+    <div class="badge">✈ Airport Transfer Specialists</div>
+    <h1>All UK Airport Transfers<br>from <span>Oxfordshire</span></h1>
+    <p>Fixed-price, door-to-door transfers to every major UK airport. Flight monitoring, meet & greet, and 24/7 availability — all included as standard.</p>
+    <div class="hero-btns">
+      <a href="tel:07923360048" class="btn-primary">📞 Call 07923 360048</a>
+      <a href="index.html#book" class="btn-secondary">💬 WhatsApp Booking</a>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--white);">
+    <div class="section-wrap">
+      <div class="section-label">All Airports</div>
+      <h2 class="section-title">Which Airport Are You Flying From?</h2>
+      <p class="section-sub">Click your airport for dedicated routes, journey times, and instant booking.</p>
+      <div class="airports-grid">
+        <a href="heathrow.html" class="airport-card">
+          <div class="ac-top"><div class="ac-icon">✈️</div><div class="ac-code">LHR</div></div>
+          <div class="ac-name">Heathrow Airport</div>
+          <div class="ac-meta">The UK's busiest airport, with 5 terminals served by O2 Taxi. Our most popular route from across Oxfordshire.</div>
+          <div class="ac-stats">
+            <div class="ac-stat"><strong>From Thame</strong>~55 min</div>
+            <div class="ac-stat"><strong>From Chinnor</strong>~50 min</div>
+            <div class="ac-stat"><strong>Terminals</strong>T2, T3, T4, T5</div>
+          </div>
+          <div class="ac-link">View routes & book →</div>
+        </a>
+        <a href="gatwick.html" class="airport-card">
+          <div class="ac-top"><div class="ac-icon">✈️</div><div class="ac-code">LGW</div></div>
+          <div class="ac-name">Gatwick Airport</div>
+          <div class="ac-meta">London's second largest airport. Both North and South terminals covered. Popular with easyJet and British Airways.</div>
+          <div class="ac-stats">
+            <div class="ac-stat"><strong>From Thame</strong>~75 min</div>
+            <div class="ac-stat"><strong>From Watlington</strong>~70 min</div>
+            <div class="ac-stat"><strong>Terminals</strong>North & South</div>
+          </div>
+          <div class="ac-link">View routes & book →</div>
+        </a>
+        <a href="luton.html" class="airport-card">
+          <div class="ac-top"><div class="ac-icon">✈️</div><div class="ac-code">LTN</div></div>
+          <div class="ac-name">Luton Airport</div>
+          <div class="ac-meta">Excellent option for north Oxfordshire. Shorter journey times from Thame and surrounding villages. easyJet hub.</div>
+          <div class="ac-stats">
+            <div class="ac-stat"><strong>From Thame</strong>~40 min</div>
+            <div class="ac-stat"><strong>From Haddenham</strong>~35 min</div>
+            <div class="ac-stat"><strong>Airlines</strong>easyJet, Ryanair</div>
+          </div>
+          <div class="ac-link">View routes & book →</div>
+        </a>
+        <a href="stansted.html" class="airport-card">
+          <div class="ac-top"><div class="ac-icon">✈️</div><div class="ac-code">STN</div></div>
+          <div class="ac-name">Stansted Airport</div>
+          <div class="ac-meta">Ryanair's main UK hub. We cover Stansted with competitive fixed prices and a relaxed, comfortable ride east.</div>
+          <div class="ac-stats">
+            <div class="ac-stat"><strong>From Thame</strong>~90 min</div>
+            <div class="ac-stat"><strong>Airlines</strong>Ryanair, Jet2</div>
+            <div class="ac-stat"><strong>Terminals</strong>Single terminal</div>
+          </div>
+          <div class="ac-link">View routes & book →</div>
+        </a>
+        <a href="birmingham.html" class="airport-card">
+          <div class="ac-top"><div class="ac-icon">✈️</div><div class="ac-code">BHX</div></div>
+          <div class="ac-name">Birmingham Airport</div>
+          <div class="ac-meta">Great alternative to southern airports. Often cheaper flights and quick journey times from north Oxfordshire.</div>
+          <div class="ac-stats">
+            <div class="ac-stat"><strong>From Thame</strong>~75 min</div>
+            <div class="ac-stat"><strong>Airlines</strong>TUI, Ryanair, BA</div>
+            <div class="ac-stat"><strong>Terminals</strong>T1 & T2</div>
+          </div>
+          <div class="ac-link">View routes & book →</div>
+        </a>
+        <a href="oxford.html" class="airport-card">
+          <div class="ac-top"><div class="ac-icon">✈️</div><div class="ac-code">OXF</div></div>
+          <div class="ac-name">Oxford Airport</div>
+          <div class="ac-meta">Private, charter and corporate flights from Kidlington. Short hop from across Oxfordshire. Executive service available.</div>
+          <div class="ac-stats">
+            <div class="ac-stat"><strong>From Thame</strong>~20 min</div>
+            <div class="ac-stat"><strong>From Chinnor</strong>~25 min</div>
+            <div class="ac-stat"><strong>Type</strong>Private & charter</div>
+          </div>
+          <div class="ac-link">View routes & book →</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="routes-banner">
+    <div class="section-wrap">
+      <div class="section-label" style="color:var(--green-glow)">Long-Tail Routes</div>
+      <h2 class="section-title light">Popular Airport Routes from Your Village</h2>
+      <p class="section-sub light">Click your exact route for a dedicated page with pricing guide and booking.</p>
+      <div class="routes-grid">
+        <a href="heathrow-thame.html" class="route-pill">Heathrow from Thame <span>→</span></a>
+        <a href="heathrow-chinnor.html" class="route-pill">Heathrow from Chinnor <span>→</span></a>
+        <a href="heathrow-watlington.html" class="route-pill">Heathrow from Watlington <span>→</span></a>
+        <a href="heathrow-princes-risborough.html" class="route-pill">Heathrow from Princes Risborough <span>→</span></a>
+        <a href="gatwick-thame.html" class="route-pill">Gatwick from Thame <span>→</span></a>
+        <a href="gatwick-chinnor.html" class="route-pill">Gatwick from Chinnor <span>→</span></a>
+        <a href="gatwick-watlington.html" class="route-pill">Gatwick from Watlington <span>→</span></a>
+        <a href="luton-thame.html" class="route-pill">Luton from Thame <span>→</span></a>
+        <a href="luton-princes-risborough.html" class="route-pill">Luton from Princes Risborough <span>→</span></a>
+        <a href="stansted-thame.html" class="route-pill">Stansted from Thame <span>→</span></a>
+        <a href="birmingham-thame.html" class="route-pill">Birmingham from Thame <span>→</span></a>
+        <a href="heathrow-long-crendon.html" class="route-pill">Heathrow from Long Crendon <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--off-white);">
+    <div class="section-wrap">
+      <div class="section-label">Everything Included</div>
+      <h2 class="section-title">What's Included in Every Airport Transfer</h2>
+      <p class="section-sub">No hidden extras. Everything below is included in your fixed price.</p>
+      <div class="includes-grid">
+        <div class="include-item"><div class="include-icon">🛬</div><div class="include-text"><strong>Flight Monitoring</strong><p>We track your flight in real time and adjust pick-up if delayed.</p></div></div>
+        <div class="include-item"><div class="include-icon">📋</div><div class="include-text"><strong>Meet & Greet</strong><p>Name board in arrivals hall on all collection journeys.</p></div></div>
+        <div class="include-item"><div class="include-icon">💷</div><div class="include-text"><strong>Fixed Price</strong><p>Quoted price is what you pay. Tolls, parking and waiting included.</p></div></div>
+        <div class="include-item"><div class="include-icon">🕐</div><div class="include-text"><strong>24/7 Service</strong><p>We run every hour of every day, 365 days a year.</p></div></div>
+        <div class="include-item"><div class="include-icon">🧳</div><div class="include-text"><strong>Luggage Help</strong><p>Driver will assist with your bags — no extra charge.</p></div></div>
+        <div class="include-item"><div class="include-icon">❄️</div><div class="include-text"><strong>Air-Conditioned</strong><p>Clean, comfortable, air-conditioned vehicles for every journey.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo"><div class="nav-logo-icon">O2</div><div class="nav-logo-text">O2 <span>Taxi</span></div></div>
+        <p>Professional airport transfers and local taxi covering all of Oxfordshire. Available 24/7, 365 days.</p>
+        <div style="margin-top:14px"><a href="tel:07923360048" style="color:var(--green-glow);font-weight:700;font-size:1rem;text-decoration:none">📞 07923 360048</a></div>
+      </div>
+      <div class="footer-col"><h5>Airports</h5><ul><li><a href="heathrow.html">Heathrow (LHR)</a></li><li><a href="gatwick.html">Gatwick (LGW)</a></li><li><a href="luton.html">Luton (LTN)</a></li><li><a href="stansted.html">Stansted (STN)</a></li><li><a href="birmingham.html">Birmingham (BHX)</a></li><li><a href="oxford.html">Oxford (OXF)</a></li></ul></div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="services.html">Airport Transfers</a></li><li><a href="services.html">Local Taxi</a></li><li><a href="services.html">Corporate Travel</a></li><li><a href="services.html">Long Distance</a></li><li><a href="services.html">School Runs</a></li></ul></div>
+      <div class="footer-col"><h5>Areas</h5><ul><li><a href="areas/thame.html">Thame</a></li><li><a href="areas/chinnor.html">Chinnor</a></li><li><a href="areas/watlington.html">Watlington</a></li><li><a href="areas/princes-risborough.html">Princes Risborough</a></li><li><a href="areas.html">All Areas →</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 O2 Taxi. All rights reserved. | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a></p><p><a href="mailto:info@o2taxi.com">info@o2taxi.com</a></p></div>
+  </footer>
+  <a href="https://wa.me/447923360048?text=Hi%20O2%20Taxi%2C%20I%27d%20like%20to%20book%20an%20airport%20transfer." target="_blank" class="wa-float"><svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+</body>
+</html>

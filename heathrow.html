@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heathrow Airport Taxi | O2 Taxi – Transfers from Thame, Chinnor & Oxfordshire</title>
+  <meta name="description" content="Fixed-price Heathrow airport transfers from Thame, Chinnor, Watlington, Princes Risborough and all Oxfordshire villages. Meet & greet, flight tracking, 24/7. Call O2 Taxi: 07923 360048." />
+  <link rel="canonical" href="https://airport.o2taxi.com/heathrow.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TaxiService",
+    "name": "O2 Taxi – Heathrow Airport Transfers",
+    "telephone": "+447923360048",
+    "url": "https://airport.o2taxi.com/heathrow.html",
+    "areaServed": ["Thame", "Chinnor", "Watlington", "Princes Risborough", "Oxfordshire"],
+    "description": "Fixed-price Heathrow airport transfers from Oxfordshire. All terminals covered. Flight tracking and meet & greet included."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --green-deep:#0d3d2b;--green-mid:#155e3e;--green-bright:#1fa65c;--green-light:#27c96f;--green-glow:#3dffa0;
+      --gold:#f0c040;--white:#f8fdf9;--off-white:#eef7f1;--text-dark:#0a1f14;--text-mid:#2e4a39;--text-muted:#5a7a66;
+      --card-bg:#ffffff;--shadow:0 4px 32px rgba(13,61,43,0.13);--radius:14px;--radius-lg:24px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--text-dark);overflow-x:hidden;}
+    h1,h2,h3,h4,h5{font-family:'Syne',sans-serif;}
+
+    nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(13,61,43,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(39,201,111,0.15);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:68px;}
+    .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+    .nav-logo-icon{width:42px;height:42px;background:linear-gradient(135deg,var(--green-bright),var(--green-glow));border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:18px;color:var(--green-deep);}
+    .nav-logo-text{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:#fff;}
+    .nav-logo-text span{color:var(--green-glow);}
+    .nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
+    .nav-links a{color:rgba(255,255,255,0.82);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color 0.2s;}
+    .nav-links a:hover{color:var(--green-glow);}
+    .nav-cta{background:linear-gradient(135deg,var(--green-bright),var(--green-light));color:#fff;font-weight:600;font-size:0.88rem;padding:10px 20px;border-radius:50px;text-decoration:none;transition:all 0.2s;box-shadow:0 2px 12px rgba(39,201,111,0.35);}
+
+    .page-hero{
+      padding:130px 5% 80px;
+      background:radial-gradient(ellipse 80% 60% at 60% 30%,rgba(39,201,111,0.08) 0%,transparent 70%),linear-gradient(160deg,var(--green-deep) 0%,#0a2a1c 55%,#071a10 100%);
+      text-align:center;
+    }
+    .page-hero .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(39,201,111,0.12);border:1px solid rgba(39,201,111,0.3);color:var(--green-glow);font-size:0.78rem;font-weight:600;padding:6px 14px;border-radius:50px;margin-bottom:20px;text-transform:uppercase;letter-spacing:0.05em;}
+    .page-hero h1{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:800;color:#fff;line-height:1.1;margin-bottom:16px;}
+    .page-hero h1 span{color:var(--green-glow);}
+    .page-hero p{color:rgba(255,255,255,0.7);font-size:1.05rem;max-width:600px;margin:0 auto 32px;line-height:1.7;}
+    .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+    .btn-primary{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--green-bright),var(--green-light));color:#fff;font-weight:700;font-size:1rem;padding:15px 30px;border-radius:50px;text-decoration:none;transition:all 0.25s;box-shadow:0 4px 20px rgba(39,201,111,0.4);font-family:'Syne',sans-serif;}
+    .btn-secondary{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);border:1.5px solid rgba(255,255,255,0.25);color:#fff;font-weight:600;font-size:1rem;padding:15px 28px;border-radius:50px;text-decoration:none;transition:all 0.25s;}
+
+    .terminals{background:var(--off-white);padding:70px 5%;}
+    .terminals h2{font-size:1.8rem;font-weight:800;color:var(--text-dark);margin-bottom:8px;text-align:center;}
+    .terminals p{color:var(--text-muted);text-align:center;margin-bottom:40px;}
+    .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;max-width:900px;margin:0 auto;}
+    .term-card{background:var(--card-bg);border:1.5px solid #d8ede0;border-radius:var(--radius);padding:22px 20px;text-align:center;transition:all 0.25s;}
+    .term-card:hover{border-color:var(--green-bright);transform:translateY(-3px);box-shadow:var(--shadow);}
+    .term-num{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--green-bright);margin-bottom:6px;}
+    .term-name{font-weight:600;font-size:0.95rem;color:var(--text-dark);margin-bottom:4px;}
+    .term-airlines{font-size:0.8rem;color:var(--text-muted);}
+
+    .routes-section{padding:70px 5%;background:var(--white);}
+    .routes-section h2{font-size:1.8rem;font-weight:800;color:var(--text-dark);margin-bottom:8px;}
+    .routes-section p{color:var(--text-muted);margin-bottom:40px;}
+    .routes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;}
+    .route-card{background:var(--off-white);border:1.5px solid #e0ede6;border-radius:var(--radius);padding:22px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:inherit;transition:all 0.25s;}
+    .route-card:hover{border-color:var(--green-bright);background:var(--white);transform:translateX(4px);}
+    .route-from{font-weight:700;font-size:0.95rem;color:var(--text-dark);}
+    .route-time{font-size:0.82rem;color:var(--text-muted);margin-top:3px;}
+    .route-arrow{color:var(--green-bright);font-size:1.3rem;}
+
+    .info-section{background:linear-gradient(160deg,var(--green-deep),#0a2a1c);padding:70px 5%;}
+    .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;max-width:1100px;margin:0 auto;}
+    .info-card{background:rgba(255,255,255,0.06);border:1px solid rgba(39,201,111,0.15);border-radius:var(--radius-lg);padding:28px;}
+    .info-icon{font-size:2rem;margin-bottom:14px;}
+    .info-title{font-family:'Syne',sans-serif;font-weight:700;color:#fff;margin-bottom:8px;}
+    .info-text{color:rgba(255,255,255,0.6);font-size:0.88rem;line-height:1.65;}
+
+    .booking-strip{background:var(--off-white);padding:70px 5%;}
+    .booking-wrap{max-width:680px;margin:0 auto;background:var(--green-deep);border-radius:var(--radius-lg);padding:40px;}
+    .booking-wrap h2{font-size:1.6rem;font-weight:800;color:#fff;margin-bottom:6px;}
+    .booking-wrap p{color:rgba(255,255,255,0.6);font-size:0.9rem;margin-bottom:28px;}
+    .form-group{margin-bottom:14px;}
+    .form-group label{display:block;font-size:0.75rem;font-weight:600;color:rgba(255,255,255,0.55);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;}
+    .form-group input,.form-group select{width:100%;padding:12px 16px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:10px;color:#fff;font-size:0.95rem;font-family:'DM Sans',sans-serif;}
+    .form-group input::placeholder{color:rgba(255,255,255,0.35);}
+    .form-group input:focus,.form-group select:focus{outline:none;border-color:var(--green-bright);}
+    .form-group select option{background:#0d3d2b;}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+    .btn-book{width:100%;padding:15px;background:linear-gradient(135deg,var(--green-bright),var(--green-light));border:none;border-radius:10px;color:#fff;font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;cursor:pointer;margin-top:8px;transition:all 0.25s;box-shadow:0 4px 20px rgba(39,201,111,0.35);}
+    .btn-book:hover{transform:translateY(-1px);box-shadow:0 8px 30px rgba(39,201,111,0.5);}
+
+    .faq-section{padding:70px 5%;background:var(--white);}
+    .faq-section h2{font-size:1.8rem;font-weight:800;color:var(--text-dark);margin-bottom:40px;}
+    .faq-item{border-bottom:1px solid #e0ede6;padding:20px 0;}
+    .faq-q{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--text-dark);margin-bottom:10px;cursor:pointer;}
+    .faq-a{color:var(--text-muted);font-size:0.92rem;line-height:1.7;}
+
+    .wa-float{position:fixed;bottom:28px;right:28px;z-index:999;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.5);text-decoration:none;transition:all 0.25s;animation:wa-pulse 2.5s infinite;}
+    @keyframes wa-pulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,0.5),0 0 0 0 rgba(37,211,102,0.4);}50%{box-shadow:0 4px 20px rgba(37,211,102,0.5),0 0 0 14px rgba(37,211,102,0);}}
+    .wa-float svg{width:32px;height:32px;}
+
+    footer{background:var(--green-deep);color:rgba(255,255,255,0.65);padding:40px 5% 24px;text-align:center;}
+    footer p{font-size:0.85rem;margin-bottom:8px;}
+    footer a{color:var(--green-glow);text-decoration:none;}
+
+    @media(max-width:768px){.nav-links,.nav-cta{display:none;}.form-row{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">O2</div>
+      <div class="nav-logo-text">O2 <span>Taxi</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="airports.html">✈ Airports</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="areas.html">Areas</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <a href="tel:07923360048" class="nav-cta">📞 07923 360048</a>
+  </nav>
+
+  <div style="background:linear-gradient(90deg,var(--green-bright),var(--green-light));text-align:center;padding:14px 5%;margin-top:68px;">
+    <a href="tel:07923360048" style="color:#fff;font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;text-decoration:none;">📞 Book Now: 07923 360048 &nbsp;|&nbsp; Fixed Price Heathrow Transfers – All Terminals</a>
+  </div>
+
+  <section class="page-hero">
+    <div class="badge">✈ Heathrow Airport Transfers</div>
+    <h1>Heathrow Airport Taxi from<br><span>Oxfordshire</span></h1>
+    <p>Fixed-price transfers to all Heathrow terminals from Thame, Chinnor, Watlington, Princes Risborough and every Oxfordshire village. Flight monitoring, meet & greet, and 24/7 availability included.</p>
+    <div class="hero-btns">
+      <a href="tel:07923360048" class="btn-primary">📞 Call to Book</a>
+      <a href="#book-lhr" class="btn-secondary">💬 WhatsApp Booking</a>
+    </div>
+  </section>
+
+  <!-- TERMINALS -->
+  <section class="terminals">
+    <div style="max-width:1100px;margin:0 auto;">
+      <h2>All Heathrow Terminals Covered</h2>
+      <p>We drop off and collect from all five Heathrow terminals. Tell us your terminal when booking.</p>
+      <div class="term-grid">
+        <div class="term-card">
+          <div class="term-num">T2</div>
+          <div class="term-name">The Queen's Terminal</div>
+          <div class="term-airlines">United, Air Canada, Lufthansa</div>
+        </div>
+        <div class="term-card">
+          <div class="term-num">T3</div>
+          <div class="term-name">Terminal 3</div>
+          <div class="term-airlines">American, Emirates, Qantas</div>
+        </div>
+        <div class="term-card">
+          <div class="term-num">T4</div>
+          <div class="term-name">Terminal 4</div>
+          <div class="term-airlines">KLM, Malaysia, Saudi</div>
+        </div>
+        <div class="term-card">
+          <div class="term-num">T5</div>
+          <div class="term-name">British Airways</div>
+          <div class="term-airlines">All BA flights, Iberia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTES -->
+  <section class="routes-section">
+    <div style="max-width:1100px;margin:0 auto;">
+      <h2>Popular Heathrow Transfer Routes</h2>
+      <p>Click a route to book directly via WhatsApp</p>
+      <div class="routes-grid">
+        <a href="heathrow-thame.html" class="route-card">
+          <div><div class="route-from">Thame → Heathrow</div><div class="route-time">~55 min · Most popular</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+        <a href="heathrow-chinnor.html" class="route-card">
+          <div><div class="route-from">Chinnor → Heathrow</div><div class="route-time">~50 min</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+        <a href="heathrow-watlington.html" class="route-card">
+          <div><div class="route-from">Watlington → Heathrow</div><div class="route-time">~60 min</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+        <a href="heathrow-princes-risborough.html" class="route-card">
+          <div><div class="route-from">Princes Risborough → Heathrow</div><div class="route-time">~55 min</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+        <a href="heathrow-long-crendon.html" class="route-card">
+          <div><div class="route-from">Long Crendon → Heathrow</div><div class="route-time">~55 min</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+        <a href="heathrow-haddenham.html" class="route-card">
+          <div><div class="route-from">Haddenham → Heathrow</div><div class="route-time">~50 min</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+        <a href="heathrow-aston-rowant.html" class="route-card">
+          <div><div class="route-from">Aston Rowant → Heathrow</div><div class="route-time">~50 min</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+        <a href="heathrow-benson.html" class="route-card">
+          <div><div class="route-from">Benson → Heathrow</div><div class="route-time">~65 min</div></div>
+          <div class="route-arrow">→</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO CARDS -->
+  <section class="info-section">
+    <div style="max-width:1100px;margin:0 auto;margin-bottom:40px;text-align:center;">
+      <p style="font-size:0.78rem;font-weight:700;color:var(--green-glow);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">Why Book With Us</p>
+      <h2 style="font-size:2rem;font-weight:800;color:#fff;">Everything Included, No Extras</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-icon">🛬</div>
+        <div class="info-title">Flight Monitoring</div>
+        <div class="info-text">We track your flight in real time. If it's delayed, we adjust. You won't be left waiting — and you won't pay extra for the wait.</div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">📋</div>
+        <div class="info-title">Meet & Greet</div>
+        <div class="info-text">On arrivals, we meet you in the terminal with a name board — no stressful searching for your driver after a long flight.</div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">💷</div>
+        <div class="info-title">Fixed Prices</div>
+        <div class="info-text">Quoted price is what you pay. No surge pricing, no meter ticking, no surprises. All road tolls, parking, and waiting included.</div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🕐</div>
+        <div class="info-title">Any Hour, Any Day</div>
+        <div class="info-text">We run 24 hours, 365 days. Whether your flight is at 4am or Christmas Day, we'll be there.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section class="booking-strip" id="book-lhr">
+    <div class="booking-wrap">
+      <h2>Book Your Heathrow Transfer</h2>
+      <p>Fill in the form and we'll send your booking straight to WhatsApp for instant confirmation</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="lName" placeholder="Full name" />
+        </div>
+        <div class="form-group">
+          <label>Pickup Location</label>
+          <input type="text" id="lPickup" placeholder="Village / address" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Heathrow Terminal</label>
+        <select id="lTerm">
+          <option>Terminal 2</option>
+          <option>Terminal 3</option>
+          <option>Terminal 4</option>
+          <option selected>Terminal 5 (British Airways)</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" id="lDate" />
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <input type="time" id="lTime" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Flight Number</label>
+          <input type="text" id="lFlight" placeholder="e.g. BA254" />
+        </div>
+        <div class="form-group">
+          <label>Passengers</label>
+          <select id="lPax">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn-book" onclick="bookHeathrow()">💬 Book via WhatsApp</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div style="max-width:800px;margin:0 auto;">
+      <h2>Heathrow Transfer FAQs</h2>
+      <div class="faq-item">
+        <div class="faq-q">How much does a Heathrow taxi from Thame cost?</div>
+        <div class="faq-a">We provide fixed prices based on your exact pickup address and terminal. Call 07923 360048 or message via WhatsApp for an instant quote. Prices typically start from £65–£85 depending on your location.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How long does the journey from Thame to Heathrow take?</div>
+        <div class="faq-a">Approximately 50–65 minutes depending on traffic. We factor in expected journey time and recommend leaving adequate time. We'll advise on the best departure time when you book.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What if my flight is delayed?</div>
+        <div class="faq-a">We track all incoming flights in real time. If your flight is delayed, we'll adjust our arrival time accordingly. You won't be charged extra for the wait.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you cover early morning pickups for Heathrow?</div>
+        <div class="faq-a">Yes — we operate 24/7, 365 days a year. We regularly do 2am, 3am and 4am airport runs from across Oxfordshire.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can you take us to any Heathrow terminal?</div>
+        <div class="faq-a">Yes. We serve all Heathrow terminals — T2, T3, T4 and T5. Just tell us your terminal when booking.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 O2 Taxi | Heathrow Airport Transfers from Oxfordshire</p>
+    <p><a href="tel:07923360048">07923 360048</a> · <a href="mailto:info@o2taxi.com">info@o2taxi.com</a> · <a href="index.html">Home</a> · <a href="airports.html">All Airports</a></p>
+  </footer>
+
+  <a href="https://wa.me/447923360048?text=Hi%20O2%20Taxi%2C%20I%27d%20like%20to%20book%20a%20Heathrow%20transfer." target="_blank" class="wa-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    function bookHeathrow() {
+      const name   = document.getElementById('lName').value || 'Not given';
+      const pickup = document.getElementById('lPickup').value || 'Not given';
+      const term   = document.getElementById('lTerm').value;
+      const date   = document.getElementById('lDate').value || 'TBC';
+      const time   = document.getElementById('lTime').value || 'TBC';
+      const flight = document.getElementById('lFlight').value || 'N/A';
+      const pax    = document.getElementById('lPax').value;
+      const msg = `✈️ *Heathrow Transfer Booking – O2 Taxi*\n\n👤 Name: ${name}\n📍 Pickup: ${pickup}\n🛬 Terminal: ${term}\n📅 Date: ${date}\n🕐 Time: ${time}\n✈️ Flight: ${flight}\n👥 Passengers: ${pax}\n\nPlease confirm booking and price. Thank you!`;
+      window.open('https://wa.me/447923360048?text=' + encodeURIComponent(msg), '_blank');
+    }
+    const today = new Date().toISOString().split('T')[0];
+    const el = document.getElementById('lDate'); if(el) el.min = today;
+  </script>
+</body>
+</html>
